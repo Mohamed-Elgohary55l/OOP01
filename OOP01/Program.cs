@@ -1,4 +1,6 @@
-﻿namespace OOP01
+﻿using System.Diagnostics;
+
+namespace OOP01
 {
     internal class Program
     {
@@ -28,7 +30,14 @@
 
 
 
-            #region Q1
+            #region Q3
+            Smart_Delivery_Management_System s1 = new Smart_Delivery_Management_System("New York", "potatos", 123);
+            s1.Street = "Main Street";
+            Console.WriteLine($"before modification: {s1.GetFullAddress()}");
+           string fullAddress = s1.GetFullAddress();
+            fullAddress= "Changed Address";
+            Console.WriteLine($"new address: {fullAddress}");
+            Console.WriteLine($"after modification: {s1.GetFullAddress()}");
 
             #endregion
 
